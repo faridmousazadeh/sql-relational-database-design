@@ -1,5 +1,15 @@
 # SQL Relational Database Design & Normalization
 
+## Quick tour for reviewers
+
+Two relational normalization case studies demonstrate how to transform repeating source fields and dependent attributes into linked tables with primary keys, foreign keys and associative relationships.
+
+- [Design notes and ER diagrams](docs/database-design.md)
+- [Book catalog normalization](sql/portfolio/fudgenbooks_normalization.sql)
+- [Consulting project normalization](sql/portfolio/xyz_consulting_normalization.sql)
+
+The SQL demonstrates schema design and transformation patterns through third normal form. The portfolio copies preserve source provenance; the final scripts have not been runtime-verified. Review database setup and table-drop statements before executing them.
+
 ## Overview
 
 This repository contains SQL Server relational database design and normalization coursework for IST 659. The FudgeBooks and XYZ Consulting exercises show transitions from source tables containing repeated or dependent information to related tables with keys and relationships.
